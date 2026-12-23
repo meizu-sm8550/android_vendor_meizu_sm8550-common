@@ -33364,18 +33364,6 @@ android_app_import {
 }
 
 android_app_import {
-    name: "QFingerprintService",
-    owner: "meizu",
-    apk: "proprietary/vendor/app/QFingerprintService/QFingerprintService.apk",
-    preprocessed: true,
-    presigned: true,
-    dex_preopt: {
-        enabled: false,
-    },
-    soc_specific: true,
-}
-
-android_app_import {
     name: "TimeService",
     owner: "meizu",
     apk: "proprietary/vendor/app/TimeService/TimeService.apk",
@@ -33403,18 +33391,6 @@ android_app_import {
     name: "com.qualcomm.qti.gpudrivers.kalama.api33",
     owner: "meizu",
     apk: "proprietary/vendor/app/com.qualcomm.qti.gpudrivers.kalama.api33/com.qualcomm.qti.gpudrivers.kalama.api33.apk",
-    preprocessed: true,
-    presigned: true,
-    dex_preopt: {
-        enabled: false,
-    },
-    soc_specific: true,
-}
-
-android_app_import {
-    name: "pasrservice",
-    owner: "meizu",
-    apk: "proprietary/vendor/app/pasrservice/pasrservice.apk",
     preprocessed: true,
     presigned: true,
     dex_preopt: {
@@ -38512,13 +38488,6 @@ cc_prebuilt_binary {
     },
     prefer: true,
     soc_specific: true,
-}
-
-filegroup {
-    name: "m2391_carrier_config_blob",
-    srcs: [
-        "proprietary/product/overlay/CarrierConfigResCommon_Sys.apk",
-    ],
 }
 
 filegroup {
