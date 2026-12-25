@@ -1941,7 +1941,6 @@ PRODUCT_PACKAGES += \
     fix.1347671 \
     fm_qsoc_patches \
     fmconfig \
-    gt_mp_test \
     hal_proxy_daemon \
     hdcp1prov \
     hdcp2p2prov \
