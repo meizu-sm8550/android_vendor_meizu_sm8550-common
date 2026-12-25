@@ -34,8 +34,6 @@ PRODUCT_COPY_FILES += \
     vendor/meizu/m2391/proprietary/vendor/bin/qtisetprop:$(TARGET_COPY_OUT_VENDOR)/bin/qtisetprop \
     vendor/meizu/m2391/proprietary/vendor/bin/system_dlkm_modprobe.sh:$(TARGET_COPY_OUT_VENDOR)/bin/system_dlkm_modprobe.sh \
     vendor/meizu/m2391/proprietary/vendor/bin/vendor_modprobe.sh:$(TARGET_COPY_OUT_VENDOR)/bin/vendor_modprobe.sh \
-    vendor/meizu/m2391/proprietary/vendor/etc/IPACM_Filter_cfg.xml:$(TARGET_COPY_OUT_VENDOR)/etc/IPACM_Filter_cfg.xml \
-    vendor/meizu/m2391/proprietary/vendor/etc/IPACM_cfg.xml:$(TARGET_COPY_OUT_VENDOR)/etc/IPACM_cfg.xml \
     vendor/meizu/m2391/proprietary/vendor/etc/acdbdata/IDP_UPD/IDP_UPD_acdb_cal.acdb:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/IDP_UPD/IDP_UPD_acdb_cal.acdb \
     vendor/meizu/m2391/proprietary/vendor/etc/acdbdata/IDP_UPD/IDP_UPD_workspaceFileXml.qwsp:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/IDP_UPD/IDP_UPD_workspaceFileXml.qwsp \
     vendor/meizu/m2391/proprietary/vendor/etc/acdbdata/ffv_models/ffv__5.0.1_0.1__3.0.0_0.0__eai_2.10_enpu3.pmd:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/ffv_models/ffv__5.0.1_0.1__3.0.0_0.0__eai_2.10_enpu3.pmd \
@@ -215,8 +213,6 @@ PRODUCT_COPY_FILES += \
     vendor/meizu/m2391/proprietary/vendor/etc/init/init.vendor.wlan.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.vendor.wlan.rc \
     vendor/meizu/m2391/proprietary/vendor/etc/init/init_thermal-engine-v2.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init_thermal-engine-v2.rc \
     vendor/meizu/m2391/proprietary/vendor/etc/init/ipa_fws.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/ipa_fws.rc \
-    vendor/meizu/m2391/proprietary/vendor/etc/init/ipacm-diag.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/ipacm-diag.rc \
-    vendor/meizu/m2391/proprietary/vendor/etc/init/ipacm.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/ipacm.rc \
     vendor/meizu/m2391/proprietary/vendor/etc/init/loc-launcher.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/loc-launcher.rc \
     vendor/meizu/m2391/proprietary/vendor/etc/init/netmgrd.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/netmgrd.rc \
     vendor/meizu/m2391/proprietary/vendor/etc/init/nxp-uwb-service.m2391.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/nxp-uwb-service.m2391.rc \
@@ -269,7 +265,6 @@ PRODUCT_COPY_FILES += \
     vendor/meizu/m2391/proprietary/vendor/etc/init/vendor.qti.memory.pasrmanager@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.memory.pasrmanager@1.0-service.rc \
     vendor/meizu/m2391/proprietary/vendor/etc/init/vendor.qti.pasrknob@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.pasrknob@1.0-service.rc \
     vendor/meizu/m2391/proprietary/vendor/etc/init/vendor.qti.psiclient@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.psiclient@1.0-service.rc \
-    vendor/meizu/m2391/proprietary/vendor/etc/init/vendor.qti.qspa-service.m2391.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.qspa-service.m2391.rc \
     vendor/meizu/m2391/proprietary/vendor/etc/init/vendor.qti.qspmhal@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.qspmhal@1.0-service.rc \
     vendor/meizu/m2391/proprietary/vendor/etc/init/vendor.qti.rmt_storage.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.rmt_storage.rc \
     vendor/meizu/m2391/proprietary/vendor/etc/init/vendor.qti.secure_element@1.2-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.secure_element@1.2-service.rc \
@@ -1436,7 +1431,6 @@ PRODUCT_PACKAGES += \
     libtriplecam_video_optical_zoom \
     libtrustedapploader \
     libubifocus \
-    libvibrator_vendor \
     libvideoml \
     libvideooptfeature \
     libvideotxr \
@@ -1449,7 +1443,6 @@ PRODUCT_PACKAGES += \
     libvppimmotion \
     libvpplibrary \
     libvpptestutils \
-    libwifi-hal-ctrl \
     libwms \
     libwqe \
     libwvaidl \
@@ -1639,7 +1632,6 @@ PRODUCT_PACKAGES += \
     libdepthmapwrapper \
     libdepthmapwrapper_secure \
     deviceInfoServiceModuleNr \
-    sound_trigger.primary.kalama \
     tiktap_algo.default \
     vendor.qti.hardware.wifidisplaysession@1.0-impl \
     jcos_nq_client \
@@ -1715,8 +1707,6 @@ PRODUCT_PACKAGES += \
     libqsh_utils \
     libqti-qesdk-secure \
     libqtigefar \
-    libqtivibratoreffect \
-    libqtivibratoreffectoffload \
     libreffeature \
     libremosaiclib \
     librmsclib1 \
@@ -1774,7 +1764,6 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.radio.atcmdfwd-V1-ndk \
     vendor.qti.hardware.radio.internal.deviceinfo-V1-ndk \
     vendor.qti.hardware.sigma_miracast@1.0 \
-    vendor.qti.hardware.vibrator.impl \
     vendor.qti.hardware.wifi.wifilearner@1.0 \
     vendor.qti.hardware.wifidisplaysession@1.0 \
     vendor.qti.hardware.wifidisplaysessionl@1.0-halimpl \
@@ -1958,8 +1947,6 @@ PRODUCT_PACKAGES += \
     ims-dataservice-daemon \
     ims_rtp_daemon \
     imsdaemon \
-    ipacm \
-    ipacm-diag \
     irsc_util \
     ks \
     loadalgo \
@@ -2027,7 +2014,6 @@ PRODUCT_PACKAGES += \
     ubwcconvert \
     ufs-utils \
     vendor.dpmd \
-    vendor.qti.qspa-service \
     vendor.qti.qspmhal@1.0-service \
     vendor_cmd_tool \
     vmmgr \
