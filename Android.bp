@@ -38382,7 +38382,7 @@ cc_prebuilt_binary {
 filegroup {
     name: "m2391_ifaa_service_apk",
     srcs: [
-        "proprietary/system/app/IFAAService/IFAAService.apk",
+        "proprietary/system_ext/app/IFAAService/IFAAService.apk",
     ],
 }
 
