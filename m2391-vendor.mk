@@ -349,7 +349,6 @@ PRODUCT_COPY_FILES += \
     vendor/meizu/m2391/proprietary/vendor/etc/permissions/com.android.nfc_extras.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/com.android.nfc_extras.xml \
     vendor/meizu/m2391/proprietary/vendor/etc/permissions/com.android.se.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/com.android.se.xml \
     vendor/meizu/m2391/proprietary/vendor/etc/permissions/com.nxp.mifare.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/com.nxp.mifare.xml \
-    vendor/meizu/m2391/proprietary/vendor/etc/permissions/handheld_core_hardware.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/handheld_core_hardware.xml \
     vendor/meizu/m2391/proprietary/vendor/etc/permissions/noRil/apq_excluded_telephony_features.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/noRil/apq_excluded_telephony_features.xml \
     vendor/meizu/m2391/proprietary/vendor/etc/permissions/sku_kalama/android.hardware.sensor.accelerometer.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/sku_kalama/android.hardware.sensor.accelerometer.xml \
     vendor/meizu/m2391/proprietary/vendor/etc/permissions/sku_kalama/android.hardware.sensor.compass.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/sku_kalama/android.hardware.sensor.compass.xml \
@@ -853,7 +852,6 @@ PRODUCT_COPY_FILES += \
     vendor/meizu/m2391/proprietary/vendor/lib64/camera/goldResult_UW_2381.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/goldResult_UW_2381.bin \
     vendor/meizu/m2391/proprietary/vendor/lib64/camera/goldResult_UW_2391.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/goldResult_UW_2391.bin \
     vendor/meizu/m2391/proprietary/vendor/lib64/camera/imx688.pb:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/imx688.pb \
-    vendor/meizu/m2391/proprietary/vendor/rfs/rfs_symlinks:$(TARGET_COPY_OUT_VENDOR)/rfs/rfs_symlinks \
     vendor/meizu/m2391/proprietary/vendor/usr/keylayout/Vendor_2212_Product_0010.kl:$(TARGET_COPY_OUT_VENDOR)/usr/keylayout/Vendor_2212_Product_0010.kl \
     vendor/meizu/m2391/proprietary/vendor_dlkm/lib/modules/system_dlkm.modules.blocklist:$(TARGET_COPY_OUT_VENDOR_DLKM)/lib/modules/system_dlkm.modules.blocklist
 
@@ -1051,7 +1049,6 @@ PRODUCT_PACKAGES += \
     com.dsi.ant@1.0-impl \
     com.qti.chi.offline \
     com.qti.chi.override \
-    gralloc.default \
     vendor.qti.esepowermanager@1.1-impl \
     vendor.qti.hardware.alarm@1.0-impl \
     vendor.qti.hardware.bluetooth_audio@2.0-impl \
@@ -1068,7 +1065,6 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.servicetracker@1.2-impl \
     vendor.qti.memory.pasrmanager@1.0-impl \
     vendor.rongcard.hardware.eid_rk@1.0-impl \
-    vibrator.default \
     vulkan.adreno \
     lib-imscommon \
     lib-imsdcservice \
