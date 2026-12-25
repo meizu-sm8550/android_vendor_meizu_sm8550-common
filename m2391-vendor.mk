@@ -1667,7 +1667,6 @@ PRODUCT_PACKAGES += \
     libeai_float \
     libeepromcutter \
     libembmsservice \
-    libipanat \
     liblearningmodule \
     liblightninglaunches \
     liblmthermallistner \
@@ -1682,7 +1681,6 @@ PRODUCT_PACKAGES += \
     libmmosal_vendor \
     libmmrtpdecoder_vendor \
     libmmrtpencoder_vendor \
-    liboffloadhal \
     libpal_net_if \
     libprefapps \
     libprekill \
