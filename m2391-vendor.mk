@@ -210,7 +210,6 @@ PRODUCT_COPY_FILES += \
     vendor/meizu/m2391/proprietary/vendor/etc/init/vendor.meizu.hardware.fido@2.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.meizu.hardware.fido@2.0-service.rc \
     vendor/meizu/m2391/proprietary/vendor/etc/init/vendor.meizu.hardware.ifaa@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.meizu.hardware.ifaa@1.0-service.rc \
     vendor/meizu/m2391/proprietary/vendor/etc/init/vendor.meizu.hardware.meizu_charging@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.meizu.hardware.meizu_charging@1.0-service.rc \
-    vendor/meizu/m2391/proprietary/vendor/etc/init/vendor.meizu.mpower_manager.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.meizu.mpower_manager.rc \
     vendor/meizu/m2391/proprietary/vendor/etc/init/vendor.meizu.sensor_aux@1.0-default-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.meizu.sensor_aux@1.0-default-service.rc \
     vendor/meizu/m2391/proprietary/vendor/etc/init/vendor.nxp.hardware.nfc@2.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.nxp.hardware.nfc@2.0-service.rc \
     vendor/meizu/m2391/proprietary/vendor/etc/init/vendor.qsap.location.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qsap.location.rc \
@@ -288,7 +287,6 @@ PRODUCT_COPY_FILES += \
     vendor/meizu/m2391/proprietary/vendor/etc/models/acd/event.eai:$(TARGET_COPY_OUT_VENDOR)/etc/models/acd/event.eai \
     vendor/meizu/m2391/proprietary/vendor/etc/models/acd/music.eai:$(TARGET_COPY_OUT_VENDOR)/etc/models/acd/music.eai \
     vendor/meizu/m2391/proprietary/vendor/etc/models/acd/speech.eai:$(TARGET_COPY_OUT_VENDOR)/etc/models/acd/speech.eai \
-    vendor/meizu/m2391/proprietary/vendor/etc/mpower.ini:$(TARGET_COPY_OUT_VENDOR)/etc/mpower.ini \
     vendor/meizu/m2391/proprietary/vendor/etc/msm_irqbalance.conf:$(TARGET_COPY_OUT_VENDOR)/etc/msm_irqbalance.conf \
     vendor/meizu/m2391/proprietary/vendor/etc/perf/avcsysnodesconfigs.xml:$(TARGET_COPY_OUT_VENDOR)/etc/perf/avcsysnodesconfigs.xml \
     vendor/meizu/m2391/proprietary/vendor/etc/perf/commonresourceconfigs.xml:$(TARGET_COPY_OUT_VENDOR)/etc/perf/commonresourceconfigs.xml \
@@ -1690,7 +1688,6 @@ PRODUCT_PACKAGES += \
     libwfduibcsrc_vendor \
     libwfduibcsrcinterface_vendor \
     libwfdutils_proprietary \
-    libxcharge_manager \
     ls_nq_client \
     se_nq_extn_client \
     libasphere \
@@ -1895,7 +1892,6 @@ PRODUCT_PACKAGES += \
     mdm_helper_proxy \
     meizu_charging_helper \
     mlid \
-    mpower_manager \
     msm_irqbalance \
     netmgrd \
     pd-mapper \
