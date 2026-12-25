@@ -34,22 +34,10 @@ PRODUCT_COPY_FILES += \
     vendor/meizu/m2391/proprietary/vendor/bin/qtisetprop:$(TARGET_COPY_OUT_VENDOR)/bin/qtisetprop \
     vendor/meizu/m2391/proprietary/vendor/bin/system_dlkm_modprobe.sh:$(TARGET_COPY_OUT_VENDOR)/bin/system_dlkm_modprobe.sh \
     vendor/meizu/m2391/proprietary/vendor/bin/vendor_modprobe.sh:$(TARGET_COPY_OUT_VENDOR)/bin/vendor_modprobe.sh \
-    vendor/meizu/m2391/proprietary/vendor/etc/acdbdata/IDP_UPD/IDP_UPD_acdb_cal.acdb:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/IDP_UPD/IDP_UPD_acdb_cal.acdb \
-    vendor/meizu/m2391/proprietary/vendor/etc/acdbdata/IDP_UPD/IDP_UPD_workspaceFileXml.qwsp:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/IDP_UPD/IDP_UPD_workspaceFileXml.qwsp \
     vendor/meizu/m2391/proprietary/vendor/etc/acdbdata/ffv_models/ffv__5.0.1_0.1__3.0.0_0.0__eai_2.10_enpu3.pmd:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/ffv_models/ffv__5.0.1_0.1__3.0.0_0.0__eai_2.10_enpu3.pmd \
     vendor/meizu/m2391/proprietary/vendor/etc/acdbdata/ffv_models/ffv__5.0.1_0.1__eai_2.10_enpu3.pmd:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/ffv_models/ffv__5.0.1_0.1__eai_2.10_enpu3.pmd \
-    vendor/meizu/m2391/proprietary/vendor/etc/acdbdata/kalama_cdp/CDP_acdb_cal.acdb:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/kalama_cdp/CDP_acdb_cal.acdb \
-    vendor/meizu/m2391/proprietary/vendor/etc/acdbdata/kalama_cdp/CDP_workspaceFileXml.qwsp:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/kalama_cdp/CDP_workspaceFileXml.qwsp \
-    vendor/meizu/m2391/proprietary/vendor/etc/acdbdata/kalama_cdp_apq/CDP_APQ_acdb_cal.acdb:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/kalama_cdp_apq/CDP_APQ_acdb_cal.acdb \
-    vendor/meizu/m2391/proprietary/vendor/etc/acdbdata/kalama_cdp_apq/CDP_APQ_workspaceFileXml.qwsp:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/kalama_cdp_apq/CDP_APQ_workspaceFileXml.qwsp \
-    vendor/meizu/m2391/proprietary/vendor/etc/acdbdata/kalama_grd/GRD_acdb_cal.acdb:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/kalama_grd/GRD_acdb_cal.acdb \
-    vendor/meizu/m2391/proprietary/vendor/etc/acdbdata/kalama_grd/GRD_workspaceFileXml.qwsp:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/kalama_grd/GRD_workspaceFileXml.qwsp \
     vendor/meizu/m2391/proprietary/vendor/etc/acdbdata/kalama_mtp/MTP_acdb_cal.acdb:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/kalama_mtp/MTP_acdb_cal.acdb \
     vendor/meizu/m2391/proprietary/vendor/etc/acdbdata/kalama_mtp/MTP_workspaceFileXml.qwsp:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/kalama_mtp/MTP_workspaceFileXml.qwsp \
-    vendor/meizu/m2391/proprietary/vendor/etc/acdbdata/kalama_mtp_apq/MTP_APQ_acdb_cal.acdb:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/kalama_mtp_apq/MTP_APQ_acdb_cal.acdb \
-    vendor/meizu/m2391/proprietary/vendor/etc/acdbdata/kalama_mtp_apq/MTP_APQ_workspaceFileXml.qwsp:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/kalama_mtp_apq/MTP_APQ_workspaceFileXml.qwsp \
-    vendor/meizu/m2391/proprietary/vendor/etc/acdbdata/kalama_qrd/QRD_acdb_cal.acdb:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/kalama_qrd/QRD_acdb_cal.acdb \
-    vendor/meizu/m2391/proprietary/vendor/etc/acdbdata/kalama_qrd/QRD_workspaceFileXml.qwsp:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/kalama_qrd/QRD_workspaceFileXml.qwsp \
     vendor/meizu/m2391/proprietary/vendor/etc/acdbdata/nn_ns_models/fai__2.0.0_0.1__3.0.0_0.0__3.1.0_0.0__3.2.0_0.0__eai_2.7_enpu3.pmd:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/nn_ns_models/fai__2.0.0_0.1__3.0.0_0.0__3.1.0_0.0__3.2.0_0.0__eai_2.7_enpu3.pmd \
     vendor/meizu/m2391/proprietary/vendor/etc/acdbdata/nn_ns_models/fai__2.0.0_0.1__3.0.0_0.0__eai_1.36_enpu2.pmd:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/nn_ns_models/fai__2.0.0_0.1__3.0.0_0.0__eai_1.36_enpu2.pmd \
     vendor/meizu/m2391/proprietary/vendor/etc/acdbdata/nn_ns_models/fai__2.3.0_0.1__3.0.0_0.0__eai_1.10.pmd:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/nn_ns_models/fai__2.3.0_0.1__3.0.0_0.0__eai_1.10.pmd \
@@ -75,20 +63,7 @@ PRODUCT_COPY_FILES += \
     vendor/meizu/m2391/proprietary/vendor/etc/audio/sku_kalama/audio_effects.conf:$(TARGET_COPY_OUT_VENDOR)/etc/audio/sku_kalama/audio_effects.conf \
     vendor/meizu/m2391/proprietary/vendor/etc/audio/sku_kalama/audio_effects.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio/sku_kalama/audio_effects.xml \
     vendor/meizu/m2391/proprietary/vendor/etc/audio/sku_kalama/audio_policy_configuration.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio/sku_kalama/audio_policy_configuration.xml \
-    vendor/meizu/m2391/proprietary/vendor/etc/audio/sku_kalama/mixer_paths_kalama_cdp.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio/sku_kalama/mixer_paths_kalama_cdp.xml \
-    vendor/meizu/m2391/proprietary/vendor/etc/audio/sku_kalama/mixer_paths_kalama_cdp_apq.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio/sku_kalama/mixer_paths_kalama_cdp_apq.xml \
-    vendor/meizu/m2391/proprietary/vendor/etc/audio/sku_kalama/mixer_paths_kalama_cdp_wsa883x.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio/sku_kalama/mixer_paths_kalama_cdp_wsa883x.xml \
-    vendor/meizu/m2391/proprietary/vendor/etc/audio/sku_kalama/mixer_paths_kalama_grd.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio/sku_kalama/mixer_paths_kalama_grd.xml \
     vendor/meizu/m2391/proprietary/vendor/etc/audio/sku_kalama/mixer_paths_kalama_mtp.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio/sku_kalama/mixer_paths_kalama_mtp.xml \
-    vendor/meizu/m2391/proprietary/vendor/etc/audio/sku_kalama/mixer_paths_kalama_mtp_apq.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio/sku_kalama/mixer_paths_kalama_mtp_apq.xml \
-    vendor/meizu/m2391/proprietary/vendor/etc/audio/sku_kalama/mixer_paths_kalama_qrd.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio/sku_kalama/mixer_paths_kalama_qrd.xml \
-    vendor/meizu/m2391/proprietary/vendor/etc/audio/sku_kalama/mixer_paths_meizu_stub.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio/sku_kalama/mixer_paths_meizu_stub.xml \
-    vendor/meizu/m2391/proprietary/vendor/etc/audio/sku_kalama/resourcemanager_kalama_cdp.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio/sku_kalama/resourcemanager_kalama_cdp.xml \
-    vendor/meizu/m2391/proprietary/vendor/etc/audio/sku_kalama/resourcemanager_kalama_cdp_apq.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio/sku_kalama/resourcemanager_kalama_cdp_apq.xml \
-    vendor/meizu/m2391/proprietary/vendor/etc/audio/sku_kalama/resourcemanager_kalama_grd.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio/sku_kalama/resourcemanager_kalama_grd.xml \
-    vendor/meizu/m2391/proprietary/vendor/etc/audio/sku_kalama/resourcemanager_kalama_mtp_apq.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio/sku_kalama/resourcemanager_kalama_mtp_apq.xml \
-    vendor/meizu/m2391/proprietary/vendor/etc/audio/sku_kalama/resourcemanager_kalama_qrd.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio/sku_kalama/resourcemanager_kalama_qrd.xml \
-    vendor/meizu/m2391/proprietary/vendor/etc/audio/sku_kalama/resourcemanager_meizu_stub.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio/sku_kalama/resourcemanager_meizu_stub.xml \
     vendor/meizu/m2391/proprietary/vendor/etc/audio/sku_kalama_qssi/audio_policy_configuration.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio/sku_kalama_qssi/audio_policy_configuration.xml \
     vendor/meizu/m2391/proprietary/vendor/etc/audio_policy_volumes.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_policy_volumes.xml \
     vendor/meizu/m2391/proprietary/vendor/etc/backend_conf.xml:$(TARGET_COPY_OUT_VENDOR)/etc/backend_conf.xml \
@@ -226,10 +201,8 @@ PRODUCT_COPY_FILES += \
     vendor/meizu/m2391/proprietary/vendor/etc/init/qmipriod.debug.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/qmipriod.debug.rc \
     vendor/meizu/m2391/proprietary/vendor/etc/init/qmipriod.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/qmipriod.rc \
     vendor/meizu/m2391/proprietary/vendor/etc/init/qseecomd.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/qseecomd.rc \
-    vendor/meizu/m2391/proprietary/vendor/etc/init/qvrd_vndr.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/qvrd_vndr.rc \
     vendor/meizu/m2391/proprietary/vendor/etc/init/shsusrd.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/shsusrd.rc \
     vendor/meizu/m2391/proprietary/vendor/etc/init/ssgtzd.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/ssgtzd.rc \
-    vendor/meizu/m2391/proprietary/vendor/etc/init/sxrd.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/sxrd.rc \
     vendor/meizu/m2391/proprietary/vendor/etc/init/tlpd.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/tlpd.rc \
     vendor/meizu/m2391/proprietary/vendor/etc/init/update_erf_partition.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/update_erf_partition.rc \
     vendor/meizu/m2391/proprietary/vendor/etc/init/vendor.display.color@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.display.color@1.0-service.rc \
@@ -362,12 +335,6 @@ PRODUCT_COPY_FILES += \
     vendor/meizu/m2391/proprietary/vendor/etc/qguard.json:$(TARGET_COPY_OUT_VENDOR)/etc/qguard.json \
     vendor/meizu/m2391/proprietary/vendor/etc/qti_fp/dm_ai/dmai_config.txt:$(TARGET_COPY_OUT_VENDOR)/etc/qti_fp/dm_ai/dmai_config.txt \
     vendor/meizu/m2391/proprietary/vendor/etc/qti_fp/qfp_config.txt:$(TARGET_COPY_OUT_VENDOR)/etc/qti_fp/qfp_config.txt \
-    vendor/meizu/m2391/proprietary/vendor/etc/qvr/cfg/519/0/65536/mtpkailua.txt:$(TARGET_COPY_OUT_VENDOR)/etc/qvr/cfg/519/0/65536/mtpkailua.txt \
-    vendor/meizu/m2391/proprietary/vendor/etc/qvr/cfg/519/0/65536/mtpkailua_6dof_config.xml:$(TARGET_COPY_OUT_VENDOR)/etc/qvr/cfg/519/0/65536/mtpkailua_6dof_config.xml \
-    vendor/meizu/m2391/proprietary/vendor/etc/qvr/cfg/519/0/65536/mtpkailua_qvr_3dof_tracker_config.txt:$(TARGET_COPY_OUT_VENDOR)/etc/qvr/cfg/519/0/65536/mtpkailua_qvr_3dof_tracker_config.txt \
-    vendor/meizu/m2391/proprietary/vendor/etc/qvr/qvr_hid_device_list.txt:$(TARGET_COPY_OUT_VENDOR)/etc/qvr/qvr_hid_device_list.txt \
-    vendor/meizu/m2391/proprietary/vendor/etc/qvr/qvr_usb_device_list.txt:$(TARGET_COPY_OUT_VENDOR)/etc/qvr/qvr_usb_device_list.txt \
-    vendor/meizu/m2391/proprietary/vendor/etc/qvr/qvrservice_config.txt:$(TARGET_COPY_OUT_VENDOR)/etc/qvr/qvrservice_config.txt \
     vendor/meizu/m2391/proprietary/vendor/etc/res/images/default/charger/meizu_fhd_background.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/default/charger/meizu_fhd_background.png \
     vendor/meizu/m2391/proprietary/vendor/etc/res/images/default/charger/meizu_fhd_bat_ac_low.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/default/charger/meizu_fhd_bat_ac_low.png \
     vendor/meizu/m2391/proprietary/vendor/etc/res/images/default/charger/meizu_fhd_bat_usb_low_en.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/default/charger/meizu_fhd_bat_usb_low_en.png \
@@ -401,8 +368,6 @@ PRODUCT_COPY_FILES += \
     vendor/meizu/m2391/proprietary/vendor/etc/seccomp_policy/qsap_sensors.policy:$(TARGET_COPY_OUT_VENDOR)/etc/seccomp_policy/qsap_sensors.policy \
     vendor/meizu/m2391/proprietary/vendor/etc/seccomp_policy/qspm.policy:$(TARGET_COPY_OUT_VENDOR)/etc/seccomp_policy/qspm.policy \
     vendor/meizu/m2391/proprietary/vendor/etc/seccomp_policy/qti-systemd.policy:$(TARGET_COPY_OUT_VENDOR)/etc/seccomp_policy/qti-systemd.policy \
-    vendor/meizu/m2391/proprietary/vendor/etc/seccomp_policy/qvr@2.0.policy:$(TARGET_COPY_OUT_VENDOR)/etc/seccomp_policy/qvr@2.0.policy \
-    vendor/meizu/m2391/proprietary/vendor/etc/seccomp_policy/sxr@2.0.policy:$(TARGET_COPY_OUT_VENDOR)/etc/seccomp_policy/sxr@2.0.policy \
     vendor/meizu/m2391/proprietary/vendor/etc/seccomp_policy/vendor.qti.hardware.dsp.policy:$(TARGET_COPY_OUT_VENDOR)/etc/seccomp_policy/vendor.qti.hardware.dsp.policy \
     vendor/meizu/m2391/proprietary/vendor/etc/seccomp_policy/wfdhdcphalservice.policy:$(TARGET_COPY_OUT_VENDOR)/etc/seccomp_policy/wfdhdcphalservice.policy \
     vendor/meizu/m2391/proprietary/vendor/etc/seccomp_policy/wfdvndservice.policy:$(TARGET_COPY_OUT_VENDOR)/etc/seccomp_policy/wfdvndservice.policy \
@@ -1025,7 +990,6 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.btconfigstore@2.0-impl \
     vendor.qti.hardware.bttpi-impl \
     vendor.qti.hardware.capabilityconfigstore@1.0-impl \
-    vendor.qti.hardware.fm@1.0-impl \
     vendor.qti.hardware.qccvndhal@1.0-impl \
     vendor.qti.hardware.qseecom@1.0-impl \
     vendor.qti.hardware.sensorscalibrate@1.0-impl \
@@ -1128,7 +1092,6 @@ PRODUCT_PACKAGES += \
     libcv_common \
     libdataitems \
     libdiag \
-    libdiagjni \
     libdigital-dimming \
     libdisp-aba \
     libdisplayqos \
@@ -1147,7 +1110,6 @@ PRODUCT_PACKAGES += \
     libesesbprovision \
     libeva \
     libeva_util \
-    libeye_tracking_dsp_sample_stub \
     libfastcrc \
     libfastcvdsp_stub \
     libfastcvopt \
@@ -1345,13 +1307,6 @@ PRODUCT_PACKAGES += \
     libqtikeymint \
     libqtjsonhelper \
     libqtnodes \
-    libqvr_cam_cdsp_driver_stub \
-    libqvr_cdsp_driver_stub \
-    libqvr_eyetracking_plugin \
-    libqvrcamera_client.qti \
-    libqvrcameraplayback \
-    libqvrservice \
-    libqvrservice_client.qti \
     librcc \
     librcmask \
     libremosaic_wrapper \
@@ -1413,8 +1368,6 @@ PRODUCT_PACKAGES += \
     libstreamparser \
     libsubsystem_control \
     libswregistrationalgo \
-    libsxrservice \
-    libsxrservice_client.qti \
     libsynergy_loc_api \
     libsynx \
     libsys_info_cache \
@@ -1545,7 +1498,6 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.qconfig@1.0 \
     vendor.qti.hardware.qseecom@1.0 \
     vendor.qti.hardware.qteeconnector@1.0 \
-    vendor.qti.hardware.qxr-V1-ndk \
     vendor.qti.hardware.radio.am-V1-ndk \
     vendor.qti.hardware.radio.am@1.0 \
     vendor.qti.hardware.radio.atcmdfwd@1.0 \
@@ -1827,17 +1779,12 @@ PRODUCT_PACKAGES += \
     vendor_lib_rfsa_adsp_libbitml_nsp_skel_so \
     vendor_lib_rfsa_adsp_libbitml_nsp_v2_skel_so \
     vendor_lib_rfsa_adsp_libdsp_streamer_binning_so \
-    vendor_lib_rfsa_adsp_libdsp_streamer_qvrcam_receiver_so \
     vendor_lib_rfsa_adsp_libevadsp_3_0_so \
-    vendor_lib_rfsa_adsp_libeye_tracking_dsp_sample_skel_so \
     vendor_lib_rfsa_adsp_libhalide_hexagon_remote_skel_so \
     vendor_lib_rfsa_adsp_libhdr_skel_so \
     vendor_lib_rfsa_adsp_libmctfengine_skel_so \
     vendor_lib_rfsa_adsp_libmobilenet_dsp_frc_so \
     vendor_lib_rfsa_adsp_libmobilenet_dsp_frc_networks_so \
-    vendor_lib_rfsa_adsp_libqvr_3dof_tracker_skel_so \
-    vendor_lib_rfsa_adsp_libqvr_cam_dsp_driver_skel_so \
-    vendor_lib_rfsa_adsp_libqvr_dsp_driver_skel_so \
     vendor_lib_rfsa_adsp_libtracker_6dof_skel_8450_so \
     vendor_lib_rfsa_adsp_libvpp_ais_so \
     vendor_lib_rfsa_adsp_libvpp_ais_networks_so \
@@ -1867,7 +1814,6 @@ PRODUCT_PACKAGES += \
     com.qualcomm.qti.gpudrivers.kalama.api33 \
     powermodule_java \
     ATFWD-daemon \
-    GPTEE_Sample_client \
     KmInstallKeybox \
     StoreKeybox \
     WVStoreKeybox \
@@ -1883,7 +1829,6 @@ PRODUCT_PACKAGES += \
     cnss_diag \
     ctrlapp_dut \
     diag-router \
-    diag_mdlog \
     diagcommd \
     dlsc \
     dpmQmiMgr \
@@ -1894,8 +1839,6 @@ PRODUCT_PACKAGES += \
     fan_service \
     feature_enabler_client \
     fix.1347671 \
-    fm_qsoc_patches \
-    fmconfig \
     hal_proxy_daemon \
     hdcp1prov \
     hdcp2p2prov \
@@ -1916,8 +1859,6 @@ PRODUCT_PACKAGES += \
     qconfigservice \
     qcrilNrd \
     qfp-daemon \
-    qvrservice \
-    sxrservice \
     vendor.display.color@1.0-service \
     vendor.meizu.hardware.fido@2.0-service \
     vendor.meizu.hardware.ifaa@1.0-service \
@@ -1979,12 +1920,8 @@ PRODUCT_PACKAGES += \
     qrtr-ns \
     qsap_dcfd \
     qsap_qapeservice \
-    qseecom_sample_client \
     qseecomd \
     qti \
-    qvrdatacapture \
-    qvrdatalogger \
-    qvrdatauploader \
     qwesd \
     rmt_storage \
     rpmbClient \
@@ -1993,15 +1930,11 @@ PRODUCT_PACKAGES += \
     shsusrd \
     slim_daemon \
     smartzram_tool \
-    smcinvoke_example \
-    smcinvoke_skeleton \
-    smcinvoke_skeleton_cpp \
     spu_install_keybox \
     sscrpcd \
     ssgqmigd \
     ssgqmigd64 \
     ssgtzd \
-    ssr_diag \
     ssr_setup \
     subsystem_ramdump \
     tftp_server \
