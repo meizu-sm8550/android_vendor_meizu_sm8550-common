@@ -9220,64 +9220,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libFace3DTA",
-    owner: "meizu",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libFace3DTA.so",
-            ],
-            shared_libs: [
-                "liblog",
-                "libutils",
-                "libQSEEComAPI",
-                "libcutils",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libFace3D_hlos",
-    owner: "meizu",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libFace3D_hlos.so",
-            ],
-            shared_libs: [
-                "libFace3DTA",
-                "libQ6MSFR_manager_stub",
-                "libscveCommon_stub",
-                "liblog",
-                "libcdsprpc",
-                "libutils",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
     name: "libFlacSwDec",
     owner: "meizu",
     strip: {
@@ -12277,41 +12219,6 @@ cc_prebuilt_library_shared {
             shared_libs: [
                 "liblog",
                 "libcdsprpc",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libface3d_dev",
-    owner: "meizu",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libface3d_dev.so",
-            ],
-            shared_libs: [
-                "libutils",
-                "libbinder",
-                "liblog",
-                "libcutils",
-                "libui",
-                "libbase",
-                "libdmabufheap",
-                "libvmmem",
-                "libFace3D_hlos",
-                "libFace3DTA",
-                "libQ6MSFR_manager_stub",
                 "libc++",
                 "libc",
                 "libm",
@@ -38607,66 +38514,4 @@ filegroup {
     srcs: [
         "proprietary/vendor/overlay/WifiResTarget_spf.apk",
     ],
-}
-
-cc_prebuilt_library_shared {
-    name: "vendor.xingji.hardware.biometrics.face@1.0",
-    owner: "meizu",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/vendor.xingji.hardware.biometrics.face@1.0.so",
-            ],
-            shared_libs: [
-                "libhidlbase",
-                "liblog",
-                "libutils",
-                "libcutils",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_binary {
-    name: "vendor.xingji.hardware.biometrics.face@1.0-service",
-    owner: "meizu",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/bin/hw/vendor.xingji.hardware.biometrics.face@1.0-service",
-            ],
-            shared_libs: [
-                "libbase",
-                "libc",
-                "libcutils",
-                "libdmabufheap",
-                "libhidlbase",
-                "libion",
-                "liblog",
-                "libutils",
-                "android.hardware.biometrics.face@1.0",
-                "vendor.xingji.hardware.biometrics.face@1.0",
-                "libc++",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    relative_install_path: "hw",
-    soc_specific: true,
 }

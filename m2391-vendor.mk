@@ -280,7 +280,6 @@ PRODUCT_COPY_FILES += \
     vendor/meizu/m2391/proprietary/vendor/etc/init/vendor.rongcard.hardware.eid_rk@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.rongcard.hardware.eid_rk@1.0-service.rc \
     vendor/meizu/m2391/proprietary/vendor/etc/init/vendor.sensors.qti.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.sensors.qti.rc \
     vendor/meizu/m2391/proprietary/vendor/etc/init/vendor.sensors.sscrpcd.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.sensors.sscrpcd.rc \
-    vendor/meizu/m2391/proprietary/vendor/etc/init/vendor.xingji.hardware.biometrics.face@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.xingji.hardware.biometrics.face@1.0-service.rc \
     vendor/meizu/m2391/proprietary/vendor/etc/init/vmmgr.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vmmgr.rc \
     vendor/meizu/m2391/proprietary/vendor/etc/init/vppservice.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vppservice.rc \
     vendor/meizu/m2391/proprietary/vendor/etc/init/wfdvndservice.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/wfdvndservice.rc \
@@ -785,16 +784,6 @@ PRODUCT_COPY_FILES += \
     vendor/meizu/m2391/proprietary/vendor/firmware/spk-music-out.txt:$(TARGET_COPY_OUT_VENDOR)/firmware/spk-music-out.txt \
     vendor/meizu/m2391/proprietary/vendor/firmware/spk-music.txt:$(TARGET_COPY_OUT_VENDOR)/firmware/spk-music.txt \
     vendor/meizu/m2391/proprietary/vendor/firmware/spk-voice.txt:$(TARGET_COPY_OUT_VENDOR)/firmware/spk-voice.txt \
-    vendor/meizu/m2391/proprietary/vendor/firmware/stapp64.b00:$(TARGET_COPY_OUT_VENDOR)/firmware/stapp64.b00 \
-    vendor/meizu/m2391/proprietary/vendor/firmware/stapp64.b01:$(TARGET_COPY_OUT_VENDOR)/firmware/stapp64.b01 \
-    vendor/meizu/m2391/proprietary/vendor/firmware/stapp64.b02:$(TARGET_COPY_OUT_VENDOR)/firmware/stapp64.b02 \
-    vendor/meizu/m2391/proprietary/vendor/firmware/stapp64.b03:$(TARGET_COPY_OUT_VENDOR)/firmware/stapp64.b03 \
-    vendor/meizu/m2391/proprietary/vendor/firmware/stapp64.b04:$(TARGET_COPY_OUT_VENDOR)/firmware/stapp64.b04 \
-    vendor/meizu/m2391/proprietary/vendor/firmware/stapp64.b05:$(TARGET_COPY_OUT_VENDOR)/firmware/stapp64.b05 \
-    vendor/meizu/m2391/proprietary/vendor/firmware/stapp64.b06:$(TARGET_COPY_OUT_VENDOR)/firmware/stapp64.b06 \
-    vendor/meizu/m2391/proprietary/vendor/firmware/stapp64.b07:$(TARGET_COPY_OUT_VENDOR)/firmware/stapp64.b07 \
-    vendor/meizu/m2391/proprietary/vendor/firmware/stapp64.b08:$(TARGET_COPY_OUT_VENDOR)/firmware/stapp64.b08 \
-    vendor/meizu/m2391/proprietary/vendor/firmware/stapp64.mdt:$(TARGET_COPY_OUT_VENDOR)/firmware/stapp64.mdt \
     vendor/meizu/m2391/proprietary/vendor/firmware/tiktap_config.txt:$(TARGET_COPY_OUT_VENDOR)/firmware/tiktap_config.txt \
     vendor/meizu/m2391/proprietary/vendor/firmware/tiktap_params.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/tiktap_params.bin \
     vendor/meizu/m2391/proprietary/vendor/firmware/tiktap_wave.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/tiktap_wave.bin \
@@ -1098,8 +1087,6 @@ PRODUCT_PACKAGES += \
     libCB \
     libDspIOProxy_stub \
     libEvrcSwCodec \
-    libFace3DTA \
-    libFace3D_hlos \
     libFlacSwDec \
     libGPMTEEC_vendor \
     libGPTEE_vendor \
@@ -1198,7 +1185,6 @@ PRODUCT_PACKAGES += \
     libeva \
     libeva_util \
     libeye_tracking_dsp_sample_stub \
-    libface3d_dev \
     libfastcrc \
     libfastcvdsp_stub \
     libfastcvopt \
@@ -2001,8 +1987,6 @@ PRODUCT_PACKAGES += \
     vendor.qti.psiclient@1.0-service \
     vendor.qti.secure_element@1.2-service \
     vendor.rongcard.hardware.eid_rk@1.0-service \
-    vendor.xingji.hardware.biometrics.face@1.0 \
-    vendor.xingji.hardware.biometrics.face@1.0-service \
     image_update \
     ims-dataservice-daemon \
     ims_rtp_daemon \
