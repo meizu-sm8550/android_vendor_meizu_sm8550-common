@@ -32913,8 +32913,7 @@ android_app_import {
     name: "CACertService",
     owner: "meizu",
     apk: "proprietary/vendor/app/CACertService/CACertService.apk",
-    preprocessed: true,
-    presigned: true,
+    certificate: "platform",
     dex_preopt: {
         enabled: false,
     },
@@ -32925,11 +32924,13 @@ android_app_import {
     name: "CneApp",
     owner: "meizu",
     apk: "proprietary/vendor/app/CneApp/CneApp.apk",
-    preprocessed: true,
-    presigned: true,
+    certificate: "platform",
     dex_preopt: {
         enabled: false,
     },
+    required: [
+        "CneApp.libvndfwk_detect_jni.qti_vendor_symlink",
+    ],
     soc_specific: true,
 }
 
@@ -32937,8 +32938,7 @@ android_app_import {
     name: "ConnectionSecurityService",
     owner: "meizu",
     apk: "proprietary/vendor/app/ConnectionSecurityService/ConnectionSecurityService.apk",
-    preprocessed: true,
-    presigned: true,
+    certificate: "platform",
     dex_preopt: {
         enabled: false,
     },
@@ -32949,8 +32949,7 @@ android_app_import {
     name: "EidService",
     owner: "meizu",
     apk: "proprietary/vendor/app/EidService/EidService.apk",
-    preprocessed: true,
-    presigned: true,
+    certificate: "platform",
     dex_preopt: {
         enabled: false,
     },
@@ -32961,8 +32960,7 @@ android_app_import {
     name: "IWlanService",
     owner: "meizu",
     apk: "proprietary/vendor/app/IWlanService/IWlanService.apk",
-    preprocessed: true,
-    presigned: true,
+    certificate: "platform",
     dex_preopt: {
         enabled: false,
     },
@@ -32973,8 +32971,7 @@ android_app_import {
     name: "TimeService",
     owner: "meizu",
     apk: "proprietary/vendor/app/TimeService/TimeService.apk",
-    preprocessed: true,
-    presigned: true,
+    certificate: "platform",
     dex_preopt: {
         enabled: false,
     },
@@ -32985,8 +32982,7 @@ android_app_import {
     name: "TrustZoneAccessService",
     owner: "meizu",
     apk: "proprietary/vendor/app/TrustZoneAccessService/TrustZoneAccessService.apk",
-    preprocessed: true,
-    presigned: true,
+    certificate: "platform",
     dex_preopt: {
         enabled: false,
     },
@@ -32997,8 +32993,7 @@ android_app_import {
     name: "com.qualcomm.qti.gpudrivers.kalama.api33",
     owner: "meizu",
     apk: "proprietary/vendor/app/com.qualcomm.qti.gpudrivers.kalama.api33/com.qualcomm.qti.gpudrivers.kalama.api33.apk",
-    preprocessed: true,
-    presigned: true,
+    certificate: "platform",
     dex_preopt: {
         enabled: false,
     },
@@ -33009,8 +33004,7 @@ android_app_import {
     name: "powermodule_java",
     owner: "meizu",
     apk: "proprietary/vendor/app/powermodule_java/powermodule_java.apk",
-    preprocessed: true,
-    presigned: true,
+    certificate: "platform",
     dex_preopt: {
         enabled: false,
     },
