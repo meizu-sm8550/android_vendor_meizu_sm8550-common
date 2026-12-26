@@ -22,10 +22,6 @@ PRODUCT_COPY_FILES += \
     vendor/meizu/m2391/proprietary/vendor/bin/init.qcom.sdio.sh:$(TARGET_COPY_OUT_VENDOR)/bin/init.qcom.sdio.sh \
     vendor/meizu/m2391/proprietary/vendor/bin/init.qcom.sensors.sh:$(TARGET_COPY_OUT_VENDOR)/bin/init.qcom.sensors.sh \
     vendor/meizu/m2391/proprietary/vendor/bin/init.qcom.usb.sh:$(TARGET_COPY_OUT_VENDOR)/bin/init.qcom.usb.sh \
-    vendor/meizu/m2391/proprietary/vendor/bin/init.qti.kernel.debug-kalama.sh:$(TARGET_COPY_OUT_VENDOR)/bin/init.qti.kernel.debug-kalama.sh \
-    vendor/meizu/m2391/proprietary/vendor/bin/init.qti.kernel.debug.sh:$(TARGET_COPY_OUT_VENDOR)/bin/init.qti.kernel.debug.sh \
-    vendor/meizu/m2391/proprietary/vendor/bin/init.qti.kernel.early_debug-kalama.sh:$(TARGET_COPY_OUT_VENDOR)/bin/init.qti.kernel.early_debug-kalama.sh \
-    vendor/meizu/m2391/proprietary/vendor/bin/init.qti.kernel.early_debug.sh:$(TARGET_COPY_OUT_VENDOR)/bin/init.qti.kernel.early_debug.sh \
     vendor/meizu/m2391/proprietary/vendor/bin/init.qti.kernel.sh:$(TARGET_COPY_OUT_VENDOR)/bin/init.qti.kernel.sh \
     vendor/meizu/m2391/proprietary/vendor/bin/init.qti.media.sh:$(TARGET_COPY_OUT_VENDOR)/bin/init.qti.media.sh \
     vendor/meizu/m2391/proprietary/vendor/bin/init.qti.qcv.sh:$(TARGET_COPY_OUT_VENDOR)/bin/init.qti.qcv.sh \
@@ -151,13 +147,11 @@ PRODUCT_COPY_FILES += \
     vendor/meizu/m2391/proprietary/vendor/etc/hostapd/hostapd.deny:$(TARGET_COPY_OUT_VENDOR)/etc/hostapd/hostapd.deny \
     vendor/meizu/m2391/proprietary/vendor/etc/hostapd/hostapd_default.conf:$(TARGET_COPY_OUT_VENDOR)/etc/hostapd/hostapd_default.conf \
     vendor/meizu/m2391/proprietary/vendor/etc/init/android.hardware.bluetooth@1.1-service-qti.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.bluetooth@1.1-service-qti.rc \
-    vendor/meizu/m2391/proprietary/vendor/etc/init/android.hardware.camera.provider@2.4-external-service.m2391.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.camera.provider@2.4-external-service.m2391.rc \
     vendor/meizu/m2391/proprietary/vendor/etc/init/android.hardware.drm-service.widevine.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.drm-service.widevine.rc \
     vendor/meizu/m2391/proprietary/vendor/etc/init/android.hardware.drm@1.1-service.wfdhdcp.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.drm@1.1-service.wfdhdcp.rc \
     vendor/meizu/m2391/proprietary/vendor/etc/init/android.hardware.gatekeeper@1.0-service-qti.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.gatekeeper@1.0-service-qti.rc \
     vendor/meizu/m2391/proprietary/vendor/etc/init/android.hardware.gnss-aidl-service-qti.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.gnss-aidl-service-qti.rc \
     vendor/meizu/m2391/proprietary/vendor/etc/init/android.hardware.identity-service-qti.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.identity-service-qti.rc \
-    vendor/meizu/m2391/proprietary/vendor/etc/init/android.hardware.media.omx@1.0-service.m2391.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.media.omx@1.0-service.m2391.rc \
     vendor/meizu/m2391/proprietary/vendor/etc/init/android.hardware.security.keymint-service-qti.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.security.keymint-service-qti.rc \
     vendor/meizu/m2391/proprietary/vendor/etc/init/cnd.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/cnd.rc \
     vendor/meizu/m2391/proprietary/vendor/etc/init/com.qualcomm.qti.wifidisplayhal@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/com.qualcomm.qti.wifidisplayhal@1.0-service.rc \
@@ -198,7 +192,6 @@ PRODUCT_COPY_FILES += \
     vendor/meizu/m2391/proprietary/vendor/etc/init/qdcmss.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/qdcmss.rc \
     vendor/meizu/m2391/proprietary/vendor/etc/init/qfp-daemon.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/qfp-daemon.rc \
     vendor/meizu/m2391/proprietary/vendor/etc/init/qguard.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/qguard.rc \
-    vendor/meizu/m2391/proprietary/vendor/etc/init/qmipriod.debug.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/qmipriod.debug.rc \
     vendor/meizu/m2391/proprietary/vendor/etc/init/qmipriod.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/qmipriod.rc \
     vendor/meizu/m2391/proprietary/vendor/etc/init/qseecomd.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/qseecomd.rc \
     vendor/meizu/m2391/proprietary/vendor/etc/init/shsusrd.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/shsusrd.rc \
@@ -297,8 +290,6 @@ PRODUCT_COPY_FILES += \
     vendor/meizu/m2391/proprietary/vendor/etc/perf/targetavcsysnodesconfigs.xml:$(TARGET_COPY_OUT_VENDOR)/etc/perf/targetavcsysnodesconfigs.xml \
     vendor/meizu/m2391/proprietary/vendor/etc/perf/targetconfig.xml:$(TARGET_COPY_OUT_VENDOR)/etc/perf/targetconfig.xml \
     vendor/meizu/m2391/proprietary/vendor/etc/perf/targetsysnodesconfigs.xml:$(TARGET_COPY_OUT_VENDOR)/etc/perf/targetsysnodesconfigs.xml \
-    vendor/meizu/m2391/proprietary/vendor/etc/perf/testcommonresourceconfigs.xml:$(TARGET_COPY_OUT_VENDOR)/etc/perf/testcommonresourceconfigs.xml \
-    vendor/meizu/m2391/proprietary/vendor/etc/perf/testtargetresourceconfigs.xml:$(TARGET_COPY_OUT_VENDOR)/etc/perf/testtargetresourceconfigs.xml \
     vendor/meizu/m2391/proprietary/vendor/etc/permissions/com.android.se.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/com.android.se.xml \
     vendor/meizu/m2391/proprietary/vendor/etc/permissions/vendor.qti.dcf.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/vendor.qti.dcf.xml \
     vendor/meizu/m2391/proprietary/vendor/etc/powerhint.xml:$(TARGET_COPY_OUT_VENDOR)/etc/powerhint.xml \
@@ -849,6 +840,8 @@ PRODUCT_PACKAGES += \
     com.qti.sensor.s5kjn1sq05 \
     com.arcsoft.node.beautyshot \
     com.arcsoft.node.realtimebokeh \
+    com.arcsoft.node.smooth_transition \
+    com.arcsoft.node.supernightraw \
     com.arcsoft.node.videosn \
     com.bots.node.vendortagwrite \
     com.qti.eisv2 \
@@ -876,6 +869,7 @@ PRODUCT_PACKAGES += \
     com.qti.node.memcpy \
     com.qti.node.ml \
     com.qti.node.muxer \
+    com.qti.node.remosaic \
     com.qti.node.seg \
     com.qti.node.stich \
     com.qti.node.swaidenoiser \
@@ -912,6 +906,8 @@ PRODUCT_PACKAGES += \
     com.qtistatic.stats.af \
     com.qtistatic.stats.awb \
     com.qtistatic.stats.pdlib \
+    libdepthmapwrapper \
+    libdepthmapwrapper_secure \
     camx.device-impl \
     camx.provider-impl \
     com.qti.camx.chiiqutils \
@@ -960,6 +956,7 @@ PRODUCT_PACKAGES += \
     com.qualcomm.qti.uceservice@2.1 \
     com.qualcomm.qti.uceservice@2.2 \
     com.qualcomm.qti.uceservice@2.3 \
+    deviceInfoServiceModuleNr \
     eglSubDriverAndroid \
     libEGL_adreno \
     libGLESv1_CM_adreno \
@@ -979,6 +976,7 @@ PRODUCT_PACKAGES += \
     com.dsi.ant@1.0-impl \
     com.qti.chi.offline \
     com.qti.chi.override \
+    tiktap_algo.default \
     vendor.qti.esepowermanager@1.1-impl \
     vendor.qti.hardware.alarm@1.0-impl \
     vendor.qti.hardware.bluetooth_audio@2.0-impl \
@@ -992,9 +990,11 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.qseecom@1.0-impl \
     vendor.qti.hardware.sensorscalibrate@1.0-impl \
     vendor.qti.hardware.servicetracker@1.2-impl \
+    vendor.qti.hardware.wifidisplaysession@1.0-impl \
     vendor.qti.memory.pasrmanager@1.0-impl \
     vendor.rongcard.hardware.eid_rk@1.0-impl \
     vulkan.adreno \
+    jcos_nq_client \
     lib-imscommon \
     lib-imsdcservice \
     lib-imsdpl \
@@ -1010,8 +1010,13 @@ PRODUCT_PACKAGES += \
     libAlacSwDec \
     libApeSwDec \
     libCB \
+    libCOSNet_spatial_qnn_quantized \
+    libDcfHalFramework \
+    libDcfHalLogger \
+    libDcfHalQtiMutex \
     libDspIOProxy_stub \
     libEvrcSwCodec \
+    libFileMux_proprietary \
     libFlacSwDec \
     libGPMTEEC_vendor \
     libGPTEE_vendor \
@@ -1023,23 +1028,43 @@ PRODUCT_PACKAGES += \
     libPeripheralStateUtils \
     libQ6MSFR_manager_stub \
     libQSEEComAPI \
+    libQTEEConnector_vendor \
     libQcelp13SwCodec \
+    libQnnCpu \
+    libQnnHtp \
+    libQnnHtpPrepare \
+    libQnnHtpV73Stub \
+    libQnnSystem \
     libQtiRilLoadable \
     libScenescape \
+    libSensorsInterface \
     libStereoRectifyWrapper \
     libTxPwrJni \
+    libadaptlaunch \
     libadm \
     libadreno_app_profiles \
     libadreno_utils \
     libadsp_default_listener \
     libadsprpc \
+    libagmmixer \
     libaidenoiser \
     libaidenoiserv2 \
     libaodoptfeature \
+    libapengine \
+    libappclassifier \
     libarcsoft_beautyshot \
     libarcsoft_chi_utils \
+    libarcsoft_dark_vision_raw \
+    libarcsoft_dual_sat \
+    libarcsoft_dual_zoomtranslator \
     libarcsoft_dualcam_refocus_video \
+    libarcsoft_mcxmflpolicy \
+    libarcsoft_qnnhtp \
+    libarcsoft_super_night_raw \
+    libarcsoft_triple_sat \
+    libarcsoft_triple_zoomtranslator \
     libarcsoft_video_super_night \
+    libaudio_log_utils \
     libbacklight-calib \
     libbase64 \
     libbatching \
@@ -1050,6 +1075,7 @@ PRODUCT_PACKAGES += \
     libbluetooth_audio_session_qti_2_1 \
     libbt-hidlclient \
     libbtnv \
+    libc++_shared \
     libcacertclient \
     libcamerapostproc \
     libcamxcommonutils \
@@ -1087,8 +1113,10 @@ PRODUCT_PACKAGES += \
     libcommonchiutils \
     libconfigdb \
     libcpion \
+    libcrussp \
     libcv_common \
     libdataitems \
+    libdepthcomputation \
     libdiag \
     libdigital-dimming \
     libdisp-aba \
@@ -1103,6 +1131,10 @@ PRODUCT_PACKAGES += \
     libdsutils \
     libdualcam_optical_zoom_control \
     libdualcam_video_optical_zoom \
+    libeai_fixed \
+    libeai_float \
+    libeepromcutter \
+    libembmsservice \
     libengineplugin \
     libesepmconfig \
     libesesbprovision \
@@ -1150,10 +1182,15 @@ PRODUCT_PACKAGES += \
     libkeymasterprovision \
     libkeymasterutils \
     liblbs_core \
+    liblearningmodule \
+    liblightninglaunches \
     liblistensoundmodel2vendor \
     libllvm-glnext \
     libllvm-qcom \
     libllvm-qgl \
+    liblmthermallistner \
+    liblmutils-ns \
+    libloadalgo_stub \
     libloc_api_v02 \
     libloc_api_wds \
     libloc_base_util \
@@ -1178,14 +1215,20 @@ PRODUCT_PACKAGES += \
     liblqe \
     libmapdata_api \
     libmasc \
+    libmcs \
     libmctfengine_stub \
     libmdmdetect \
+    libmdmimgload \
     libmdsprpc \
+    libmemperfd \
     libmemutils \
+    libmeters-ns \
+    libmeters \
     libmfGhostDetection \
     libmfec \
     libminkdescriptor \
     libminksocket_vendor \
+    libmiracast \
     libmm-hdcpmgr \
     libmm-omxcore \
     libmmcamera_bestats \
@@ -1194,6 +1237,9 @@ PRODUCT_PACKAGES += \
     libmmcamera_mfnr \
     libmmcamera_mfnr_t4 \
     libmmcamera_pdpc \
+    libmmosal_vendor \
+    libmmrtpdecoder_vendor \
+    libmmrtpencoder_vendor \
     libmpbase \
     libmzfactory \
     libnanopb \
@@ -1218,6 +1264,7 @@ PRODUCT_PACKAGES += \
     libopestriping \
     libops \
     libos \
+    libpal_net_if \
     libpasrutils \
     libpdmapper \
     libpdnotifier \
@@ -1229,8 +1276,20 @@ PRODUCT_PACKAGES += \
     libpolygon \
     libpowercallback \
     libpowercore \
+    libprefapps \
+    libprekill \
+    libprocomp \
     libpsmoptfeature \
     libqape_oem_ext \
+    libqapesdk \
+    libqc2audio_base \
+    libqc2audio_basecodec \
+    libqc2audio_core \
+    libqc2audio_hooks \
+    libqc2audio_hwaudiocodec \
+    libqc2audio_platform \
+    libqc2audio_swaudiocodec \
+    libqc2audio_utils \
     libqc2colorconvertfilter \
     libqc2filter \
     libqc2vppfilter \
@@ -1257,10 +1316,16 @@ PRODUCT_PACKAGES += \
     libqconfigclient \
     libqcrilDataModule \
     libqcrilNr \
+    libqcrilNrCellInfoModule \
     libqcrilNrFramework \
+    libqcrilNrImsModule \
     libqcrilNrLogger \
+    libqcrilNrPbmModule \
     libqcrilNrQtiBus \
     libqcrilNrQtiMutex \
+    libqcrilNrSmsModule \
+    libqcrilNrSocketModule \
+    libqcrilNrVoiceModule \
     libqcrildataaidl \
     libqcrildatactl \
     libqcrildataqos \
@@ -1270,6 +1335,8 @@ PRODUCT_PACKAGES += \
     libqdi \
     libqdp \
     libqdpr \
+    libqesdk2_0 \
+    libqfp-service \
     libqisl \
     libqll \
     libqll10 \
@@ -1292,6 +1359,7 @@ PRODUCT_PACKAGES += \
     libqseed3 \
     libqsegnet \
     libqsh_ble_pb \
+    libqsh_utils \
     libqshcamera \
     libqsocket \
     libqtbase \
@@ -1299,20 +1367,25 @@ PRODUCT_PACKAGES += \
     libqti-iopd \
     libqti-perfd-client \
     libqti-perfd \
+    libqti-qesdk-secure \
     libqti-util \
     libqti-utils \
+    libqtigefar \
     libqtikeymaster4 \
     libqtikeymint \
     libqtjsonhelper \
     libqtnodes \
     librcc \
     librcmask \
+    libreffeature \
     libremosaic_wrapper \
+    libremosaiclib \
     libril-db \
     libril-legacy \
     libril-qc-ltedirectdisc \
     libril-qc-radioconfig \
     librilqmimiscservices \
+    librmsclib1 \
     librpmb \
     libscveCommon \
     libscveCommon_stub \
@@ -1327,11 +1400,14 @@ PRODUCT_PACKAGES += \
     libsdsprpc \
     libsensor_calibration \
     libsensorcal \
+    libsensors.hal.tof \
+    libsensors.hal.tof.st \
     libsensorslog \
     libsfeShiftExtrapolation \
     libsffmpeg \
     libshsc \
     libsi \
+    libsilkyscrolls \
     libskewknob \
     libslimclient \
     libsmemlog \
@@ -1351,7 +1427,9 @@ PRODUCT_PACKAGES += \
     libsoc_helper \
     libsoc_helper_jni \
     libspcom \
+    libspectre \
     libspl \
+    libsplh \
     libspukeymint \
     libspukeymintdeviceutils \
     libspukeymintprovision \
@@ -1377,6 +1455,11 @@ PRODUCT_PACKAGES += \
     libthreadutils \
     libtime_genoff \
     libtinyxml2_1 \
+    libtlpd \
+    libtlpd_configmgr \
+    libtlpd_crypto \
+    libtlpd_internal \
+    libtlpd_logger \
     libtracker_6dof_impl \
     libtriplecam_optical_zoom_control \
     libtriplecam_video_optical_zoom \
@@ -1393,12 +1476,32 @@ PRODUCT_PACKAGES += \
     libvpphvx \
     libvppimmotion \
     libvpplibrary \
-    libvpptestutils \
+    libwfdcodecv4l2_proprietary \
+    libwfdcommonutils_proprietary \
+    libwfdconfigutils_proprietary \
+    libwfddisplayconfig_vendor \
+    libwfdhdcpcp \
+    libwfdhdcpservice_proprietary \
+    libwfdmminterface_proprietary \
+    libwfdmmservice_proprietary \
+    libwfdmmsrc_proprietary \
+    libwfdmodulehdcpsession \
+    libwfdrtsp_vendor \
+    libwfdsessionmodule \
+    libwfdsourcesession_proprietary \
+    libwfdsourcesm_proprietary \
+    libwfduibcinterface_vendor \
+    libwfduibcsink_vendor \
+    libwfduibcsinkinterface_vendor \
+    libwfduibcsrc_vendor \
+    libwfduibcsrcinterface_vendor \
+    libwfdutils_proprietary \
     libwms \
     libwqe \
     libwvaidl \
     libxml \
     libxtadapter \
+    ls_nq_client \
     nfc_nci.nqx.default.hw \
     qcrilInterfaces \
     qcrilMarshal \
@@ -1419,7 +1522,15 @@ PRODUCT_PACKAGES += \
     qtiPeripheralMgr \
     qtiril-utils \
     qtiwakelock \
+    se_nq_extn_client \
     sensors.ssc \
+    libasphere \
+    libbassboostMz \
+    libequalizerMz \
+    liblivemusicMz \
+    libquasar \
+    libshoebox \
+    libvirtualizerMz \
     uwb_uci.helios.nxp4mz \
     vendor.display.color@1.0 \
     vendor.display.color@1.1 \
@@ -1435,7 +1546,11 @@ PRODUCT_PACKAGES += \
     vendor.libdpmframework \
     vendor.libdpmtcm \
     vendor.libmwqemiptablemgr \
+    vendor.meizu.hardware.fido@2.0 \
+    vendor.meizu.hardware.ifaa@1.0 \
+    vendor.meizu.hardware.meizu_charging@1.0 \
     vendor.meizu.sensor_aux@1.0 \
+    vendor.meizu.sensor_aux_m2391@1.0-default-impl \
     vendor.nxp.hardware.nfc@2.0 \
     vendor.qti.data.factory@2.0 \
     vendor.qti.data.factory@2.1 \
@@ -1452,6 +1567,8 @@ PRODUCT_PACKAGES += \
     vendor.qti.esepowermanager@1.1 \
     vendor.qti.gnss-V5-ndk \
     vendor.qti.gnss-service \
+    vendor.qti.hardware.ListenSoundModel@1.0-impl \
+    vendor.qti.hardware.ListenSoundModel@1.0 \
     vendor.qti.hardware.alarm@1.0 \
     vendor.qti.hardware.bluetooth_sar@1.0 \
     vendor.qti.hardware.bluetooth_sar@1.1 \
@@ -1482,10 +1599,15 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.dpmservice@1.0 \
     vendor.qti.hardware.dpmservice@1.1 \
     vendor.qti.hardware.dsp@1.0 \
+    vendor.qti.hardware.embmssl@1.0 \
+    vendor.qti.hardware.embmssl@1.1 \
     vendor.qti.hardware.fingerprint@1.0 \
     vendor.qti.hardware.fm@1.0 \
     vendor.qti.hardware.iop@1.0 \
     vendor.qti.hardware.iop@2.0 \
+    vendor.qti.hardware.limits@1.0 \
+    vendor.qti.hardware.limits@1.1 \
+    vendor.qti.hardware.limits@1.2 \
     vendor.qti.hardware.mwqemadapter@1.0 \
     vendor.qti.hardware.power.powermodule@1.0 \
     vendor.qti.hardware.qccsyshal@1.0 \
@@ -1498,6 +1620,7 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.qteeconnector@1.0 \
     vendor.qti.hardware.radio.am-V1-ndk \
     vendor.qti.hardware.radio.am@1.0 \
+    vendor.qti.hardware.radio.atcmdfwd-V1-ndk \
     vendor.qti.hardware.radio.atcmdfwd@1.0 \
     vendor.qti.hardware.radio.ims-V12-ndk \
     vendor.qti.hardware.radio.ims@1.0 \
@@ -1509,6 +1632,7 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.radio.ims@1.6 \
     vendor.qti.hardware.radio.ims@1.7 \
     vendor.qti.hardware.radio.ims@1.8 \
+    vendor.qti.hardware.radio.internal.deviceinfo-V1-ndk \
     vendor.qti.hardware.radio.internal.deviceinfo@1.0 \
     vendor.qti.hardware.radio.lpa@1.0 \
     vendor.qti.hardware.radio.lpa@1.1 \
@@ -1534,11 +1658,15 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.radio.uim_remote_client@1.2 \
     vendor.qti.hardware.radio.uim_remote_server@1.0 \
     vendor.qti.hardware.sensorscalibrate@1.0 \
+    vendor.qti.hardware.sigma_miracast@1.0 \
     vendor.qti.hardware.slmadapter@1.0 \
     vendor.qti.hardware.vpp@1.1 \
     vendor.qti.hardware.vpp@1.2 \
     vendor.qti.hardware.vpp@1.3 \
     vendor.qti.hardware.vpp@2.0 \
+    vendor.qti.hardware.wifi.wifilearner@1.0 \
+    vendor.qti.hardware.wifidisplaysession@1.0 \
+    vendor.qti.hardware.wifidisplaysessionl@1.0-halimpl \
     vendor.qti.hardware.wigig.netperftuner@1.0 \
     vendor.qti.ims.callcapability@1.0 \
     vendor.qti.ims.callinfo@1.0 \
@@ -1569,155 +1697,15 @@ PRODUCT_PACKAGES += \
     vendor.qti.memory.pasrmanager@1.0 \
     vendor.qti.memory.pasrmanager@1.1 \
     vendor.qti.power.pasrmanager@1.0 \
+    vendor.qti.qesdhal@1.0 \
+    vendor.qti.qesdhal@1.1 \
+    vendor.qti.qesdhal@1.2 \
+    vendor.qti.qesdhal@1.3 \
     vendor.qti.qesdsys-V3-ndk \
     vendor.qti.qspmhal@1.0-impl \
     vendor.qti.qspmhal@1.0 \
     vendor.qti.voiceprint@1.0 \
     vendor.rongcard.hardware.eid_rk@1.0 \
-    libstagefright_foundation-meizu \
-    libstagefright_omx_vndk \
-    com.arcsoft.node.smooth_transition \
-    com.arcsoft.node.supernightraw \
-    com.qti.node.remosaic \
-    libdepthmapwrapper \
-    libdepthmapwrapper_secure \
-    deviceInfoServiceModuleNr \
-    tiktap_algo.default \
-    vendor.qti.hardware.wifidisplaysession@1.0-impl \
-    jcos_nq_client \
-    libCOSNet_spatial_qnn_quantized \
-    libDcfHalFramework \
-    libDcfHalLogger \
-    libDcfHalQtiMutex \
-    libFileMux_proprietary \
-    libQTEEConnector_vendor \
-    libQnnCpu \
-    libQnnHtp \
-    libQnnHtpPrepare \
-    libQnnHtpV73Stub \
-    libQnnSystem \
-    libSensorsInterface \
-    libadaptlaunch \
-    libagmmixer \
-    libapengine \
-    libappclassifier \
-    libarcsoft_dark_vision_raw \
-    libarcsoft_dual_sat \
-    libarcsoft_dual_zoomtranslator \
-    libarcsoft_mcxmflpolicy \
-    libarcsoft_qnnhtp \
-    libarcsoft_super_night_raw \
-    libarcsoft_triple_sat \
-    libarcsoft_triple_zoomtranslator \
-    libaudio_log_utils \
-    libc++_shared \
-    libcrussp \
-    libdepthcomputation \
-    libeai_fixed \
-    libeai_float \
-    libeepromcutter \
-    libembmsservice \
-    liblearningmodule \
-    liblightninglaunches \
-    liblmthermallistner \
-    liblmutils-ns \
-    libloadalgo_stub \
-    libmcs \
-    libmdmimgload \
-    libmemperfd \
-    libmeters-ns \
-    libmeters \
-    libmiracast \
-    libmmosal_vendor \
-    libmmrtpdecoder_vendor \
-    libmmrtpencoder_vendor \
-    libpal_net_if \
-    libprefapps \
-    libprekill \
-    libprocomp \
-    libqapesdk \
-    libqc2audio_base \
-    libqc2audio_basecodec \
-    libqc2audio_core \
-    libqc2audio_hooks \
-    libqc2audio_hwaudiocodec \
-    libqc2audio_platform \
-    libqc2audio_swaudiocodec \
-    libqc2audio_utils \
-    libqcrilNrCellInfoModule \
-    libqcrilNrImsModule \
-    libqcrilNrPbmModule \
-    libqcrilNrSmsModule \
-    libqcrilNrSocketModule \
-    libqcrilNrVoiceModule \
-    libqesdk2_0 \
-    libqfp-service \
-    libqsh_utils \
-    libqti-qesdk-secure \
-    libqtigefar \
-    libreffeature \
-    libremosaiclib \
-    librmsclib1 \
-    libsensors.hal.tof \
-    libsensors.hal.tof.st \
-    libsilkyscrolls \
-    libspectre \
-    libsplh \
-    libtlpd \
-    libtlpd_configmgr \
-    libtlpd_crypto \
-    libtlpd_internal \
-    libtlpd_logger \
-    libwfdcodecv4l2_proprietary \
-    libwfdcommonutils_proprietary \
-    libwfdconfigutils_proprietary \
-    libwfddisplayconfig_vendor \
-    libwfdhdcpcp \
-    libwfdhdcpservice_proprietary \
-    libwfdmminterface_proprietary \
-    libwfdmmservice_proprietary \
-    libwfdmmsrc_proprietary \
-    libwfdmodulehdcpsession \
-    libwfdrtsp_vendor \
-    libwfdsessionmodule \
-    libwfdsourcesession_proprietary \
-    libwfdsourcesm_proprietary \
-    libwfduibcinterface_vendor \
-    libwfduibcsink_vendor \
-    libwfduibcsinkinterface_vendor \
-    libwfduibcsrc_vendor \
-    libwfduibcsrcinterface_vendor \
-    libwfdutils_proprietary \
-    ls_nq_client \
-    se_nq_extn_client \
-    libasphere \
-    libbassboostMz \
-    libequalizerMz \
-    liblivemusicMz \
-    libquasar \
-    libshoebox \
-    libvirtualizerMz \
-    vendor.meizu.hardware.fido@2.0 \
-    vendor.meizu.hardware.ifaa@1.0 \
-    vendor.meizu.hardware.meizu_charging@1.0 \
-    vendor.meizu.sensor_aux_m2391@1.0-default-impl \
-    vendor.qti.hardware.ListenSoundModel@1.0-impl \
-    vendor.qti.hardware.ListenSoundModel@1.0 \
-    vendor.qti.hardware.embmssl@1.0 \
-    vendor.qti.hardware.embmssl@1.1 \
-    vendor.qti.hardware.limits@1.0 \
-    vendor.qti.hardware.limits@1.1 \
-    vendor.qti.hardware.limits@1.2 \
-    vendor.qti.hardware.radio.atcmdfwd-V1-ndk \
-    vendor.qti.hardware.radio.internal.deviceinfo-V1-ndk \
-    vendor.qti.hardware.sigma_miracast@1.0 \
-    vendor.qti.hardware.wifi.wifilearner@1.0 \
-    vendor.qti.hardware.wifidisplaysession@1.0 \
-    vendor.qti.hardware.wifidisplaysessionl@1.0-halimpl \
-    vendor.qti.qesdhal@1.0 \
-    vendor.qti.qesdhal@1.1 \
-    vendor.qti.qesdhal@1.2 \
-    vendor.qti.qesdhal@1.3 \
     vendor_lib_rfsa_adsp_bm3a68v08s11n29_bin \
     vendor_lib_rfsa_adsp_bm3a68v08s11n30_bin \
     vendor_lib_rfsa_adsp_bm3a68v08s11n35_bin \
@@ -1840,14 +1828,12 @@ PRODUCT_PACKAGES += \
     hdcp1prov \
     hdcp2p2prov \
     android.hardware.bluetooth@1.1-service-qti \
-    android.hardware.camera.provider@2.4-external-service \
     android.hardware.drm-service.widevine \
     android.hardware.gatekeeper@1.0-service-qti \
     android.hardware.gatekeeper@1.0-service-spu-qti \
     android.hardware.gnss-aidl-service-qti \
     android.hardware.keymaster@4.0-service-qti \
     android.hardware.keymaster@4.0-strongbox-service-qti \
-    android.hardware.media.omx@1.0-service \
     android.hardware.security.keymint-service-qti \
     android.hardware.security.keymint-service-spu-qti \
     android.hardware.uwb-service.nxp \
@@ -1908,7 +1894,6 @@ PRODUCT_PACKAGES += \
     qcc-vendor \
     qdcmss \
     qguard \
-    qmi_test_mt_client_init_instance \
     qmipriod \
     qms \
     qrtr-cfg \
