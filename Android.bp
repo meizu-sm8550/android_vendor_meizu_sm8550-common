@@ -5018,6 +5018,36 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    name: "liblmthermallistner",
+    owner: "meizu",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/liblmthermallistner.so",
+            ],
+            shared_libs: [
+                "liblog",
+                "libc",
+                "libcutils",
+                "libhidlbase",
+                "libutils",
+                "libthermalclient",
+                "android.hardware.thermal@2.0",
+                "libc++",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
     name: "liblmutils-ns",
     owner: "meizu",
     strip: {
@@ -8061,6 +8091,38 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    name: "libqcodec2_filterbase",
+    owner: "meizu",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/libqcodec2_filterbase.so",
+            ],
+            shared_libs: [
+                "libutils",
+                "libcutils",
+                "liblog",
+                "libcodec2_vndk",
+                "libqcodec2_base",
+                "libqcodec2_utils",
+                "libqcodec2_basecodec",
+                "qti.video.utils.videobufferlayout",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
     name: "libqcodec2_hooks",
     owner: "meizu",
     strip: {
@@ -8432,6 +8494,99 @@ cc_prebuilt_library_shared {
                 "qtiwakelock",
                 "android.hardware.radio-V1-ndk",
                 "android.hardware.radio.data-V1-ndk",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libqcrilNr",
+    owner: "meizu",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/libqcrilNr.so",
+            ],
+            shared_libs: [
+                "qcrilInterfaces",
+                "libhidlbase",
+                "android.hardware.radio@1.0",
+                "android.hardware.radio@1.1",
+                "android.hardware.radio@1.2",
+                "vendor.qti.hardware.radio.uim@1.0",
+                "vendor.qti.hardware.radio.uim@1.1",
+                "vendor.qti.hardware.radio.uim@1.2",
+                "vendor.qti.hardware.radio.uim_remote_server@1.0",
+                "vendor.qti.hardware.radio.uim_remote_client@1.0",
+                "libqcrilNrFramework",
+                "android.hardware.secure_element@1.0",
+                "android.hardware.secure_element@1.1",
+                "android.hardware.secure_element@1.2",
+                "vendor.qti.hardware.radio.uim_remote_client@1.1",
+                "vendor.qti.hardware.radio.uim_remote_client@1.2",
+                "vendor.qti.hardware.radio.lpa@1.0",
+                "vendor.qti.hardware.radio.lpa@1.1",
+                "vendor.qti.hardware.radio.lpa@1.2",
+                "vendor.qti.hardware.radio.lpa@1.3",
+                "libcutils",
+                "liblog",
+                "libutils",
+                "qcrild_libqcrilnrutils",
+                "libqmi_cci",
+                "libqmi_client_qmux",
+                "libdiag",
+                "libhardware_legacy",
+                "libqmiservices",
+                "librilqmimiscservices",
+                "libqmi_client_helper",
+                "libidl",
+                "libsqlite",
+                "libbinder",
+                "libmdmdetect",
+                "libperipheral_client",
+                "libqcrilNrLogger",
+                "libqcrilNrQtiMutex",
+                "libprotobuf-cpp-full-3.9.1-vendorcompat",
+                "libvndksupport",
+                "libbase",
+                "libz",
+                "libconfigdb",
+                "libxml",
+                "libqcrilNrQtiBus",
+                "qtiwakelock",
+                "qtiril-utils",
+                "qcrilMarshal",
+                "libril-db",
+                "libril-legacy",
+                "qcrilNrQmiModule",
+                "libQtiRilLoadable",
+                "libbinder_ndk",
+                "qtiPeripheralMgr",
+                "vendor.qti.hardware.radio.ims-V12-ndk",
+                "vendor.qti.hardware.radio.qtiradio-V9-ndk",
+                "vendor.qti.hardware.radio.am-V1-ndk",
+                "vendor.qti.hardware.radio.qcrilhook-V1-ndk",
+                "qcrilNr_aidl_common",
+                "qcrilNr_aidl_IRadioConfig",
+                "qcrilNr_aidl_IRadioMessaging",
+                "qcrilNr_aidl_IRadioModem",
+                "qcrilNr_aidl_IRadioNetwork",
+                "qcrilNr_aidl_IRadioSim",
+                "qcrilNr_aidl_IRadioVoice",
+                "qcrilNr_aidl_IQtiRadioConfig",
+                "qcrilNrSecureMode",
+                "libsystem_health_mon",
+                "libxml2",
                 "libc++",
                 "libc",
                 "libm",
@@ -10577,6 +10732,36 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    name: "libsnsapi",
+    owner: "meizu",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/libsnsapi.so",
+            ],
+            shared_libs: [
+                "libprotobuf-cpp-lite-3.9.1-vendorcompat",
+                "libcutils",
+                "libutils",
+                "libqmi_common_so",
+                "libqmi_cci",
+                "libqmi_encdec",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
     name: "libsnsdiaglog",
     owner: "meizu",
     strip: {
@@ -11265,6 +11450,32 @@ cc_prebuilt_library_shared {
             shared_libs: [
                 "libcutils",
                 "libutils",
+                "liblog",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libthermalclient",
+    owner: "meizu",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/libthermalclient.so",
+            ],
+            shared_libs: [
+                "libcutils",
                 "liblog",
                 "libc++",
                 "libc",
@@ -12511,6 +12722,38 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    name: "libwvaidl",
+    owner: "meizu",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/libwvaidl.so",
+            ],
+            shared_libs: [
+                "android.hardware.drm-V1-ndk",
+                "libbase",
+                "libbinder_ndk",
+                "libcrypto",
+                "libcutils",
+                "liblog",
+                "libprotobuf-cpp-lite-3.9.1-vendorcompat",
+                "libutils",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
     name: "libxml",
     owner: "meizu",
     strip: {
@@ -12648,6 +12891,39 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    name: "qcrilNrQmiModule",
+    owner: "meizu",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/qcrilNrQmiModule.so",
+            ],
+            shared_libs: [
+                "libqcrilNrLogger",
+                "libqcrilNrFramework",
+                "libqcrilNrQtiMutex",
+                "qtiril-utils",
+                "libqmi_cci",
+                "libqmi_client_qmux",
+                "libqmiservices",
+                "libqmi_client_helper",
+                "libqmi_encdec",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
     name: "qcrilNrSecureMode",
     owner: "meizu",
     strip: {
@@ -12712,6 +12988,42 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    name: "qcrilNr_aidl_IRadioConfig",
+    owner: "meizu",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/qcrilNr_aidl_IRadioConfig.so",
+            ],
+            shared_libs: [
+                "liblog",
+                "qtiril-utils",
+                "android.hardware.radio-V1-ndk",
+                "android.hardware.radio.config-V1-ndk",
+                "android.hardware.radio.sim-V1-ndk",
+                "libbinder_ndk",
+                "libbase",
+                "libbinder",
+                "libqcrilNrFramework",
+                "libqcrilNrLogger",
+                "libqcrilNrQtiMutex",
+                "qcrilNr_aidl_common",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
     name: "qcrilNr_aidl_IRadioMessaging",
     owner: "meizu",
     strip: {
@@ -12762,6 +13074,42 @@ cc_prebuilt_library_shared {
                 "qtiril-utils",
                 "android.hardware.radio-V1-ndk",
                 "android.hardware.radio.modem-V1-ndk",
+                "libbinder_ndk",
+                "libbase",
+                "libbinder",
+                "libqcrilNrFramework",
+                "libqcrilNrLogger",
+                "libqcrilNrQtiMutex",
+                "qcrilNr_aidl_common",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "qcrilNr_aidl_IRadioNetwork",
+    owner: "meizu",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/qcrilNr_aidl_IRadioNetwork.so",
+            ],
+            shared_libs: [
+                "liblog",
+                "libutils",
+                "qtiril-utils",
+                "android.hardware.radio-V1-ndk",
+                "android.hardware.radio.network-V1-ndk",
                 "libbinder_ndk",
                 "libbase",
                 "libbinder",

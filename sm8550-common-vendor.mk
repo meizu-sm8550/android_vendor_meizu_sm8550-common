@@ -527,6 +527,7 @@ PRODUCT_PACKAGES += \
     libllvm-glnext \
     libllvm-qcom \
     libllvm-qgl \
+    liblmthermallistner \
     liblmutils-ns \
     libloadalgo_stub \
     libloc_api_v02 \
@@ -627,6 +628,7 @@ PRODUCT_PACKAGES += \
     libqcodec2_bypassfilter \
     libqcodec2_core \
     libqcodec2_cvpfilter \
+    libqcodec2_filterbase \
     libqcodec2_hooks \
     libqcodec2_imgtxrfilter \
     libqcodec2_mockfilter \
@@ -638,6 +640,7 @@ PRODUCT_PACKAGES += \
     libqcodec2_v4l2codec \
     libqconfigclient \
     libqcrilDataModule \
+    libqcrilNr \
     libqcrilNrCellInfoModule \
     libqcrilNrFramework \
     libqcrilNrImsModule \
@@ -711,6 +714,7 @@ PRODUCT_PACKAGES += \
     libsns_dynamic_loader_stub \
     libsns_registry_skel \
     libsns_remote_proc_state_stub \
+    libsnsapi \
     libsnsdiaglog \
     libsnsutils \
     libsoc_helper \
@@ -735,6 +739,7 @@ PRODUCT_PACKAGES += \
     libsys_info_cache \
     libsysmon_cdsp_skel \
     libsystem_health_mon \
+    libthermalclient \
     libthreadutils \
     libtime_genoff \
     libtlpd \
@@ -775,15 +780,19 @@ PRODUCT_PACKAGES += \
     libwfdutils_proprietary \
     libwms \
     libwqe \
+    libwvaidl \
     libxml \
     libxtadapter \
     ls_nq_client \
     qcrilInterfaces \
     qcrilMarshal \
+    qcrilNrQmiModule \
     qcrilNrSecureMode \
     qcrilNr_aidl_IQtiRadioConfig \
+    qcrilNr_aidl_IRadioConfig \
     qcrilNr_aidl_IRadioMessaging \
     qcrilNr_aidl_IRadioModem \
+    qcrilNr_aidl_IRadioNetwork \
     qcrilNr_aidl_IRadioSim \
     qcrilNr_aidl_IRadioVoice \
     qcrilNr_aidl_common \
